@@ -37,22 +37,22 @@ Total: **3,126** lines of code across **37** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 541 · **Forks**: 28 · **Open issues**: 24 · **Contributors**: 2
+- **Stars**: 542 · **Forks**: 28 · **Open issues**: 25 · **Contributors**: 2
 
 ## Totals (cumulative)
 
-- **Releases**: 24 · **Merged PRs**: 3 · **Open PRs**: 0 · **Closed issues**: 18 · **Open issues**: 6 · **Commits**: 160
+- **Releases**: 24 · **Merged PRs**: 3 · **Open PRs**: 0 · **Closed issues**: 18 · **Open issues**: 7 · **Commits**: 160
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 0 | 0 | 0 | 4 | 0 |
-| last60d | 2026-10-03 | 0 | 0 | 0 | 0 | 4 | 0 |
-| 90d | 2026-09-03 | 0 | 0 | 0 | 0 | 4 | 0 |
-| last180d | 2026-06-05 | 0 | 0 | 0 | 0 | 5 | 0 |
-| 360d | 2025-12-07 | 7 | 3 | 0 | 13 | 6 | 46 |
-| last720d | 2024-12-12 | 24 | 3 | 0 | 18 | 6 | 160 |
+| 30d | 2026-11-03 | 0 | 0 | 0 | 0 | 5 | 0 |
+| last60d | 2026-10-04 | 0 | 0 | 0 | 0 | 5 | 0 |
+| 90d | 2026-09-04 | 0 | 0 | 0 | 0 | 5 | 0 |
+| last180d | 2026-06-06 | 0 | 0 | 0 | 0 | 6 | 0 |
+| 360d | 2025-12-08 | 7 | 3 | 0 | 13 | 7 | 46 |
+| last720d | 2024-12-13 | 24 | 3 | 0 | 18 | 7 | 160 |
 
 ## Release assets
 
@@ -72,12 +72,11 @@ Total: **3,126** lines of code across **37** files in the top 5 languages.
 
 ## Distribution status
 
-Reported by **7** distros on [repology.org](https://repology.org/project/pomo). **1** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
+Reported by **6** distros on [repology.org](https://repology.org/project/pomo). **2** are ✅ on the latest upstream release, **3** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
 | Nix unstable | `1.2.1` | ✅ latest |
-| Alpine edge | `0.8.1` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -88,4 +87,4 @@ Install metadata for pomo lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T19:51:40Z._
+_Snapshot: `data/card/261203.yml` · 2026-12-03T23:26:04Z._
