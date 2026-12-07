@@ -37,7 +37,7 @@ Total: **3,126** lines of code across **37** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 543 · **Forks**: 28 · **Open issues**: 25 · **Contributors**: 2
+- **Stars**: 545 · **Forks**: 28 · **Open issues**: 25 · **Contributors**: 2
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **3,126** lines of code across **37** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 0 | 0 | 0 | 5 | 0 |
-| last60d | 2026-10-07 | 0 | 0 | 0 | 0 | 5 | 0 |
-| 90d | 2026-09-07 | 0 | 0 | 0 | 0 | 5 | 0 |
-| last180d | 2026-06-09 | 0 | 0 | 0 | 0 | 6 | 0 |
-| 360d | 2025-12-11 | 7 | 3 | 0 | 13 | 7 | 46 |
-| last720d | 2024-12-16 | 24 | 3 | 0 | 18 | 7 | 160 |
+| 30d | 2026-11-07 | 0 | 0 | 0 | 0 | 5 | 0 |
+| last60d | 2026-10-08 | 0 | 0 | 0 | 0 | 5 | 0 |
+| 90d | 2026-09-08 | 0 | 0 | 0 | 0 | 5 | 0 |
+| last180d | 2026-06-10 | 0 | 0 | 0 | 0 | 6 | 0 |
+| 360d | 2025-12-12 | 7 | 3 | 0 | 13 | 7 | 46 |
+| last720d | 2024-12-17 | 24 | 3 | 0 | 18 | 7 | 160 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for pomo lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T05:31:00Z._
+_Snapshot: `data/card/261207.yml` · 2026-12-07T05:53:54Z._
