@@ -47,12 +47,12 @@ Total: **3,126** lines of code across **37** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 0 | 0 | 0 | 5 | 0 |
-| last60d | 2026-10-10 | 0 | 0 | 0 | 0 | 5 | 0 |
-| 90d | 2026-09-10 | 0 | 0 | 0 | 0 | 5 | 0 |
-| last180d | 2026-06-12 | 0 | 0 | 0 | 0 | 6 | 0 |
-| 360d | 2025-12-14 | 7 | 3 | 0 | 13 | 7 | 46 |
-| last720d | 2024-12-19 | 24 | 3 | 0 | 18 | 7 | 160 |
+| 30d | 2026-11-10 | 0 | 0 | 0 | 0 | 5 | 0 |
+| last60d | 2026-10-11 | 0 | 0 | 0 | 0 | 5 | 0 |
+| 90d | 2026-09-11 | 0 | 0 | 0 | 0 | 5 | 0 |
+| last180d | 2026-06-13 | 0 | 0 | 0 | 0 | 6 | 0 |
+| 360d | 2025-12-15 | 7 | 3 | 0 | 13 | 7 | 46 |
+| last720d | 2024-12-20 | 24 | 3 | 0 | 18 | 7 | 160 |
 
 ## Release assets
 
@@ -70,6 +70,14 @@ Total: **3,126** lines of code across **37** files in the top 5 languages.
 | [pomo_Windows_arm64.zip](https://github.com/Bahaaio/pomo/releases/download/v1.2.1/pomo_Windows_arm64.zip) | 4.9 MiB | `native/win/arm64` |
 | [pomo_Windows_x86_64.zip](https://github.com/Bahaaio/pomo/releases/download/v1.2.1/pomo_Windows_x86_64.zip) | 5.4 MiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **6** distros on [repology.org](https://repology.org/project/pomo). **2** are ✅ on the latest upstream release, **3** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Nix unstable | `1.2.1` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for pomo lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `pomo` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -79,4 +87,4 @@ Install metadata for pomo lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T09:18:34Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T12:41:45Z._
