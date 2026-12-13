@@ -14,11 +14,11 @@ x install pomo
 
 ## Code insight
 
-Total: **3,126** lines of code across **37** files in the top 5 languages.
+Total: **4,119** lines of code across **42** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 2,912 | 185 | 668 | 32 |
+| Go | 3,905 | 225 | 893 | 37 |
 | Json | 141 | 0 | 0 | 1 |
 | Nix | 48 | 0 | 6 | 1 |
 | Yaml | 25 | 9 | 5 | 1 |
@@ -32,27 +32,27 @@ Total: **3,126** lines of code across **37** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.2.1` (2026-03-13)
-- **Last commit**: 2026-06-06
+- **Last commit**: 2026-12-12
 - **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 545 · **Forks**: 28 · **Open issues**: 25 · **Contributors**: 2
+- **Stars**: 546 · **Forks**: 28 · **Open issues**: 26 · **Contributors**: 2
 
 ## Totals (cumulative)
 
-- **Releases**: 24 · **Merged PRs**: 3 · **Open PRs**: 0 · **Closed issues**: 18 · **Open issues**: 7 · **Commits**: 160
+- **Releases**: 24 · **Merged PRs**: 6 · **Open PRs**: 1 · **Closed issues**: 18 · **Open issues**: 8 · **Commits**: 163
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 0 | 0 | 0 | 5 | 0 |
-| last60d | 2026-10-13 | 0 | 0 | 0 | 0 | 5 | 0 |
-| 90d | 2026-09-13 | 0 | 0 | 0 | 0 | 5 | 0 |
-| last180d | 2026-06-15 | 0 | 0 | 0 | 0 | 6 | 0 |
-| 360d | 2025-12-17 | 7 | 3 | 0 | 13 | 7 | 46 |
-| last720d | 2024-12-22 | 24 | 3 | 0 | 18 | 7 | 160 |
+| 30d | 2026-11-13 | 0 | 3 | 1 | 0 | 6 | 3 |
+| last60d | 2026-10-14 | 0 | 3 | 1 | 0 | 6 | 3 |
+| 90d | 2026-09-14 | 0 | 3 | 1 | 0 | 6 | 3 |
+| last180d | 2026-06-16 | 0 | 3 | 1 | 0 | 7 | 3 |
+| 360d | 2025-12-18 | 7 | 6 | 1 | 13 | 8 | 49 |
+| last720d | 2024-12-23 | 24 | 6 | 1 | 18 | 8 | 163 |
 
 ## Release assets
 
@@ -70,14 +70,6 @@ Total: **3,126** lines of code across **37** files in the top 5 languages.
 | [pomo_Windows_arm64.zip](https://github.com/Bahaaio/pomo/releases/download/v1.2.1/pomo_Windows_arm64.zip) | 4.9 MiB | `native/win/arm64` |
 | [pomo_Windows_x86_64.zip](https://github.com/Bahaaio/pomo/releases/download/v1.2.1/pomo_Windows_x86_64.zip) | 5.4 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **6** distros on [repology.org](https://repology.org/project/pomo). **2** are ✅ on the latest upstream release, **3** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Nix unstable | `1.2.1` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for pomo lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `pomo` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -87,4 +79,4 @@ Install metadata for pomo lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T13:27:52Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T11:24:00Z._
