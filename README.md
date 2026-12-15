@@ -14,11 +14,11 @@ x install pomo
 
 ## Code insight
 
-Total: **4,119** lines of code across **42** files in the top 5 languages.
+Total: **4,221** lines of code across **42** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 3,905 | 225 | 893 | 37 |
+| Go | 4,007 | 233 | 921 | 37 |
 | Json | 141 | 0 | 0 | 1 |
 | Nix | 48 | 0 | 6 | 1 |
 | Yaml | 25 | 9 | 5 | 1 |
@@ -32,27 +32,27 @@ Total: **4,119** lines of code across **42** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.2.1` (2026-03-13)
-- **Last commit**: 2026-12-12
+- **Last commit**: 2026-12-15
 - **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 546 · **Forks**: 28 · **Open issues**: 26 · **Contributors**: 2
+- **Stars**: 548 · **Forks**: 29 · **Open issues**: 26 · **Contributors**: 3
 
 ## Totals (cumulative)
 
-- **Releases**: 24 · **Merged PRs**: 6 · **Open PRs**: 1 · **Closed issues**: 18 · **Open issues**: 8 · **Commits**: 163
+- **Releases**: 24 · **Merged PRs**: 10 · **Open PRs**: 0 · **Closed issues**: 18 · **Open issues**: 8 · **Commits**: 167
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 3 | 1 | 0 | 6 | 3 |
-| last60d | 2026-10-15 | 0 | 3 | 1 | 0 | 6 | 3 |
-| 90d | 2026-09-15 | 0 | 3 | 1 | 0 | 6 | 3 |
-| last180d | 2026-06-17 | 0 | 3 | 1 | 0 | 7 | 3 |
-| 360d | 2025-12-19 | 7 | 6 | 1 | 13 | 8 | 49 |
-| last720d | 2024-12-24 | 24 | 6 | 1 | 18 | 8 | 163 |
+| 30d | 2026-11-15 | 0 | 7 | 0 | 0 | 6 | 7 |
+| last60d | 2026-10-16 | 0 | 7 | 0 | 0 | 6 | 7 |
+| 90d | 2026-09-16 | 0 | 7 | 0 | 0 | 6 | 7 |
+| last180d | 2026-06-18 | 0 | 7 | 0 | 0 | 7 | 7 |
+| 360d | 2025-12-20 | 7 | 10 | 0 | 13 | 8 | 53 |
+| last720d | 2024-12-25 | 24 | 10 | 0 | 18 | 8 | 167 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for pomo lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T12:09:26Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T18:05:23Z._
