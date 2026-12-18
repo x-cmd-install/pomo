@@ -47,12 +47,12 @@ Total: **4,233** lines of code across **42** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 17 | 0 | 0 | 6 | 17 |
-| last60d | 2026-10-18 | 0 | 17 | 0 | 0 | 6 | 17 |
-| 90d | 2026-09-18 | 0 | 17 | 0 | 0 | 6 | 17 |
-| last180d | 2026-06-20 | 0 | 17 | 0 | 0 | 7 | 17 |
-| 360d | 2025-12-22 | 7 | 20 | 0 | 13 | 8 | 63 |
-| last720d | 2024-12-27 | 24 | 20 | 0 | 18 | 8 | 177 |
+| 30d | 2026-11-18 | 0 | 17 | 0 | 0 | 5 | 17 |
+| last60d | 2026-10-19 | 0 | 17 | 0 | 0 | 6 | 17 |
+| 90d | 2026-09-19 | 0 | 17 | 0 | 0 | 6 | 17 |
+| last180d | 2026-06-21 | 0 | 17 | 0 | 0 | 7 | 17 |
+| 360d | 2025-12-23 | 7 | 20 | 0 | 13 | 8 | 63 |
+| last720d | 2024-12-28 | 24 | 20 | 0 | 18 | 8 | 177 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for pomo lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T04:26:19Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T03:43:58Z._
