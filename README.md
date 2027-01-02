@@ -37,22 +37,22 @@ Total: **4,233** lines of code across **42** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 552 · **Forks**: 31 · **Open issues**: 26 · **Contributors**: 4
+- **Stars**: 553 · **Forks**: 31 · **Open issues**: 26 · **Contributors**: 4
 
 ## Totals (cumulative)
 
-- **Releases**: 24 · **Merged PRs**: 20 · **Open PRs**: 0 · **Closed issues**: 18 · **Open issues**: 8 · **Commits**: 177
+- **Releases**: 24 · **Merged PRs**: 20 · **Open PRs**: 1 · **Closed issues**: 18 · **Open issues**: 8 · **Commits**: 177
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 17 | 0 | 0 | 1 | 17 |
-| last60d | 2026-11-02 | 0 | 17 | 0 | 0 | 6 | 17 |
-| 90d | 2026-10-03 | 0 | 17 | 0 | 0 | 6 | 17 |
-| last180d | 2026-07-05 | 0 | 17 | 0 | 0 | 7 | 17 |
-| 360d | 2026-01-06 | 6 | 20 | 0 | 12 | 8 | 59 |
-| last720d | 2025-01-11 | 24 | 20 | 0 | 18 | 8 | 177 |
+| 30d | 2026-12-03 | 0 | 17 | 1 | 0 | 1 | 17 |
+| last60d | 2026-11-03 | 0 | 17 | 1 | 0 | 6 | 17 |
+| 90d | 2026-10-04 | 0 | 17 | 1 | 0 | 6 | 17 |
+| last180d | 2026-07-06 | 0 | 17 | 1 | 0 | 7 | 17 |
+| 360d | 2026-01-07 | 6 | 20 | 1 | 12 | 8 | 59 |
+| last720d | 2025-01-12 | 24 | 20 | 1 | 18 | 8 | 177 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for pomo lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T05:05:32Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T04:38:39Z._
